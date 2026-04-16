@@ -1,0 +1,22 @@
+package com.example;
+
+import static org.junit.Assert.assertArrayEquals;
+import org.junit.Test;
+
+public class AppTest {
+    
+    @Test
+    public void testMultiply() {
+        int[][] A = {{1, 2}, {3, 4}};
+        int[][] B = {{5, 6}, {7, 8}};
+        
+        // Correct mathematical output of A x B
+        int[][] expected = {{19, 22}, {43, 50}};
+        
+        int[][] result = App.multiply(A, B);
+        
+        // Checks if multi-dimensional arrays are equal
+        assertArrayEquals(expected, result);
+    }
+
+}
